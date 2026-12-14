@@ -7,17 +7,55 @@ const I18N = {
     "nav.shop": "Shop",
     "nav.gallery": "Projects",
     "nav.projects": "Projects",
+    "nav.services": "Services",
+    "nav.about": "About",
+    "nav.contact": "Contact",
     "nav.saved": "Saved",
     "nav.login": "Login",
     "nav.profile": "Profile",
     "home.eyebrow": "Architecture & interiors",
-    "home.lead": "Studio projects, furniture studies and interiors — open a card to see the work.",
+    "home.lead": "Architecture, interiors and furniture studies — calm spaces, honest materials, clear presentation.",
+    "home.strip": "Prishtinë · Houses · Interiors · Furniture · Client briefs",
     "home.ctaShop": "Shop",
     "home.ctaGallery": "View projects",
     "home.saleTitle": "All projects",
     "home.saleSub": "Filter by type or search a title.",
     "home.featuredTitle": "Selected projects",
     "home.featuredSub": "A short path into the studio — then the full set below.",
+    "home.processEyebrow": "Process",
+    "home.howLead": "Three calm steps from browsing to a prepared final.",
+    "services.eyebrow": "What we prepare",
+    "services.title": "Studio services",
+    "services.lead": "From first reference to a finished proposal — designed for how you live and work.",
+    "services.s1": "House concepts",
+    "services.s1d": "Plans, light wells, courtyards and calm façades oriented to site and daily life.",
+    "services.s2": "Interior atmospheres",
+    "services.s2d": "Living rooms, kitchens and quiet bedrooms with measured material and light.",
+    "services.s3": "Furniture studies",
+    "services.s3d": "Chairs and lounge pieces as proportion studies — form you can sit with.",
+    "services.s4": "Client briefs to final",
+    "services.s4d": "You describe the space. We return a clear design direction and presentation.",
+    "services.see": "See work",
+    "about.eyebrow": "The studio",
+    "about.title": "Quiet work for lived-in spaces",
+    "about.lead": "ArchiMuse is a small Prishtinë studio led by Verda Mjekiqi. The work sits between building, room and object — how light enters, what a material does up close, and how a space feels when you walk in.",
+    "about.lead2": "Clients browse the catalog, mark a direction, then send a short brief. We answer with a clear final proposal — not noise.",
+    "about.cv": "Meet the architect",
+    "trust.eyebrow": "For clients",
+    "trust.title": "A calm way to begin",
+    "trust.q1": "“Clear photos, clear steps — I knew what to ask for before we spoke.”",
+    "trust.a1": "— Homeowner brief",
+    "trust.q2": "“The brief form made it easy to describe materials and light without a long call.”",
+    "trust.a2": "— Interior refresh",
+    "trust.q3": "“Studio pieces felt considered — proportion first, decoration second.”",
+    "trust.a3": "— Furniture study",
+    "cta.title": "Ready when you are",
+    "cta.lead": "Send a brief, or browse the lookbook until a room feels right.",
+    "footer.tag": "Architecture, interiors and furniture studies from Prishtinë.",
+    "footer.explore": "Explore",
+    "footer.studio": "Studio",
+    "footer.connect": "Connect",
+    "footer.rights": "All rights reserved.",
     "cv.open": "Open to work",
     "cv.role": "Architecture student · 20",
     "cv.portfolio": "Portfolio",
@@ -116,7 +154,7 @@ const I18N = {
     "brief.send": "Send brief — we prepare the final",
     "brief.ok": "Received. We will prepare the proposal and send the final.",
     "brief.needInterest": "Pick at least one project type.",
-    "theme.cream": "Cream",
+    "theme.cream": "Studio",
     "theme.dark": "Dark",
     "ui.top": "Top",
     "ui.all": "All",
@@ -209,17 +247,55 @@ const I18N = {
     "nav.shop": "Dyqani",
     "nav.gallery": "Projektet",
     "nav.projects": "Projektet",
+    "nav.services": "Shërbimet",
+    "nav.about": "Rreth nesh",
+    "nav.contact": "Kontakt",
     "nav.saved": "Të ruajtura",
     "nav.login": "Hyr",
     "nav.profile": "Profili",
     "home.eyebrow": "Arkitekturë & interier",
-    "home.lead": "Projekte studio, studime mobiljesh dhe interiere — hap kartën për t’i parë.",
+    "home.lead": "Arkitekturë, interiere dhe studime mobiljesh — hapësira të qeta, materiale të ndershme, prezantim i qartë.",
+    "home.strip": "Prishtinë · Shtëpi · Interiere · Mobilje · Brief klientësh",
     "home.ctaShop": "Dyqani",
     "home.ctaGallery": "Shiko projektet",
     "home.saleTitle": "Të gjitha projektet",
     "home.saleSub": "Filtro sipas llojit ose kërko titullin.",
     "home.featuredTitle": "Projekte të zgjedhura",
     "home.featuredSub": "Një rrugë e shkurtër te studioja — pastaj të gjitha poshtë.",
+    "home.processEyebrow": "Procesi",
+    "home.howLead": "Tre hapa të qetë nga shfletimi te finalja e përgatitur.",
+    "services.eyebrow": "Çfarë përgatisim",
+    "services.title": "Shërbimet e studios",
+    "services.lead": "Nga referenca e parë te propozimi i përfunduar — për mënyrën si jetoni dhe punoni.",
+    "services.s1": "Koncepte shtëpish",
+    "services.s1d": "Plane, puse drite, oborre dhe fasada të qeta sipas vendit dhe jetës së përditshme.",
+    "services.s2": "Atmosfera interieri",
+    "services.s2d": "Dhoma ndenjeje, kuzhina dhe dhoma gjumi me material dhe dritë të matur.",
+    "services.s3": "Studime mobiljesh",
+    "services.s3d": "Karrige dhe lounge si studime proporcionesh — formë me të cilën rri.",
+    "services.s4": "Nga brief-i te finalja",
+    "services.s4d": "Ti përshkruan hapësirën. Ne kthejmë drejtim të qartë dizajni dhe prezantim.",
+    "services.see": "Shiko punën",
+    "about.eyebrow": "Studioja",
+    "about.title": "Punë e qetë për hapësira të jetuara",
+    "about.lead": "ArchiMuse është një studio e vogël në Prishtinë e udhëhequr nga Verda Mjekiqi. Puna qëndron midis ndërtesës, dhomës dhe objektit — si hyn drita, çfarë bën materiali nga afër, dhe si ndihet hapësira kur hyn.",
+    "about.lead2": "Klientët shfletojnë katalogun, zgjedhin drejtimin, pastaj dërgojnë një brief të shkurtër. Ne përgjigjemi me një propozim final të qartë — pa zhurmë.",
+    "about.cv": "Njih arkitekten",
+    "trust.eyebrow": "Për klientët",
+    "trust.title": "Një fillim i qetë",
+    "trust.q1": "“Foto të qarta, hapa të qartë — dija çfarë të kërkoj para se të flisnim.”",
+    "trust.a1": "— Brief shtëpie",
+    "trust.q2": "“Formulari i brief-it e bëri të lehtë të përshkruaja materialet dhe dritën pa një telefonatë të gjatë.”",
+    "trust.a2": "— Rifreskim interieri",
+    "trust.q3": "“Pjesët e studios ndiheshin të menduara — proporcioni i pari, dekorimi i dyti.”",
+    "trust.a3": "— Studim mobiljesh",
+    "cta.title": "Gati kur je ti",
+    "cta.lead": "Dërgo një brief, ose shfleto lookbook-un derisa një dhomë të ndihet e duhur.",
+    "footer.tag": "Arkitekturë, interiere dhe studime mobiljesh nga Prishtina.",
+    "footer.explore": "Eksploro",
+    "footer.studio": "Studioja",
+    "footer.connect": "Lidhu",
+    "footer.rights": "Të gjitha të drejtat e rezervuara.",
     "cv.open": "Në kërkim pune",
     "cv.role": "Studente arkitekture · 20 vjeç",
     "cv.portfolio": "Portofoli",
@@ -318,7 +394,7 @@ const I18N = {
     "brief.send": "Dërgo brief-in — ne e përgatisim finalen",
     "brief.ok": "U pranua. Do ta përgatisim propozimin dhe ta dërgojmë finalen.",
     "brief.needInterest": "Zgjidh të paktën një lloj projekti.",
-    "theme.cream": "Cream",
+    "theme.cream": "Studio",
     "theme.dark": "Errët",
     "ui.top": "Lart",
     "ui.all": "Të gjitha",
@@ -1339,12 +1415,95 @@ const setupBurgerMenu = () => {
   });
 
   window.addEventListener("resize", () => {
-    if (window.innerWidth > 1024) closeMenu();
+    if (window.innerWidth > 1180) closeMenu();
+  });
+
+  nav.querySelectorAll('a[href*="#"]').forEach((link) => {
+    link.addEventListener("click", () => {
+      if (window.innerWidth <= 1180) closeMenu();
+    });
   });
 };
 
 const setupPageDecor = () => {
   // Keep pages clean — no floating decorative overlays.
+};
+
+const ensureSiteFooter = () => {
+  if (document.getElementById("siteFooter")) return;
+  if (document.body.classList.contains("admin-page")) return;
+  const year = new Date().getFullYear();
+  const footer = document.createElement("footer");
+  footer.id = "siteFooter";
+  footer.className = "site-footer";
+  footer.innerHTML = `
+    <div class="site-footer-grid">
+      <div>
+        <a class="foot-brand" href="index.html">ArchiMuse</a>
+        <p data-i18n="footer.tag">${escapeHtml(t("footer.tag"))}</p>
+      </div>
+      <div>
+        <h3 data-i18n="footer.explore">${escapeHtml(t("footer.explore"))}</h3>
+        <ul>
+          <li><a href="projects.html" data-i18n="nav.projects">${escapeHtml(t("nav.projects"))}</a></li>
+          <li><a href="explore.html" data-i18n="nav.shop">${escapeHtml(t("nav.shop"))}</a></li>
+          <li><a href="index.html#services" data-i18n="nav.services">${escapeHtml(t("nav.services"))}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-i18n="footer.studio">${escapeHtml(t("footer.studio"))}</h3>
+        <ul>
+          <li><a href="index.html#about" data-i18n="nav.about">${escapeHtml(t("nav.about"))}</a></li>
+          <li><a href="cv.html">CV</a></li>
+          <li><a href="index.html#projectBrief" data-i18n="brief.cta">${escapeHtml(t("brief.cta"))}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-i18n="footer.connect">${escapeHtml(t("footer.connect"))}</h3>
+        <ul>
+          <li><a href="https://www.instagram.com/verdamjekiqi/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.linkedin.com/in/verda-mjekiqi-813731222" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="index.html#projectBrief" data-i18n="nav.contact">${escapeHtml(t("nav.contact"))}</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer-bottom">
+      <span>© ${year} ArchiMuse. <span data-i18n="footer.rights">${escapeHtml(t("footer.rights"))}</span></span>
+      <span>Prishtinë, Kosovë</span>
+    </div>
+  `;
+  document.body.appendChild(footer);
+};
+
+const setupRevealOnScroll = () => {
+  const nodes = [...document.querySelectorAll(".reveal, .service-row, .how-card, .trust-quote, .about-copy, .about-media, .cta-band, .section-intro, .section-header, .brief-intro, .brief-wizard")];
+  if (!nodes.length) return;
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduced || !("IntersectionObserver" in window)) {
+    nodes.forEach((el) => el.classList.add("is-visible"));
+    return;
+  }
+  nodes.forEach((el) => el.classList.add("reveal-on-scroll"));
+  const io = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("is-visible");
+        io.unobserve(entry.target);
+      });
+    },
+    { threshold: 0.12, rootMargin: "0px 0px -6% 0px" }
+  );
+  nodes.forEach((el) => io.observe(el));
+};
+
+const safeJsonParse = (raw, fallback) => {
+  try {
+    const value = JSON.parse(raw);
+    return value == null ? fallback : value;
+  } catch (_error) {
+    return fallback;
+  }
 };
 
 const escapeHtml = (value) =>
@@ -1414,6 +1573,8 @@ const showSkeleton = (count = 6, append = false) => {
 const hideSkeleton = () => {
   if (!feedSkeleton) return;
   feedSkeleton.classList.add("hidden");
+  feedSkeleton.innerHTML = "";
+  feedSkeleton.setAttribute("aria-hidden", "true");
 };
 
 const setupAuthForm = () => {
@@ -1693,10 +1854,10 @@ const loadPins = async ({ append = false, limit, category, sort } = {}) => {
   if (!activeGrid) return;
   if (feedState.loading) return;
   feedState.loading = true;
-  if (!append) {
-    showSkeleton(activeGrid === pinsGrid ? 6 : 8, false);
-  } else {
-    showSkeleton(4, true);
+  const alreadyPainted = !!activeGrid.querySelector(".pin-card");
+  if (!alreadyPainted) {
+    if (!append) showSkeleton(activeGrid === pinsGrid ? 6 : 8, false);
+    else showSkeleton(4, true);
   }
   try {
     const params = new URLSearchParams();
@@ -2124,9 +2285,13 @@ const setupBriefForm = () => {
       interests,
       createdAt: new Date().toISOString(),
     };
-    const stored = JSON.parse(localStorage.getItem("archimuse-briefs") || "[]");
-    stored.unshift(brief);
-    localStorage.setItem("archimuse-briefs", JSON.stringify(stored.slice(0, 40)));
+    const stored = safeJsonParse(localStorage.getItem("archimuse-briefs") || "[]", []);
+    if (!Array.isArray(stored)) {
+      localStorage.setItem("archimuse-briefs", JSON.stringify([brief]));
+    } else {
+      stored.unshift(brief);
+      localStorage.setItem("archimuse-briefs", JSON.stringify(stored.slice(0, 40)));
+    }
     form.reset();
     showStep(1);
     setMessage(t("brief.ok"), "ok");
@@ -2973,10 +3138,11 @@ const loadAdminDesigns = async () => {
 
 initTheme();
 setupLanguage();
-setupVideoBackground();
 setupAccountDrawer();
 setupBurgerMenu();
 setupPageDecor();
+ensureSiteFooter();
+setupRevealOnScroll();
 {
   setupPublicChrome();
   const studio = filterStudioCatalog(FALLBACK_DESIGNS);

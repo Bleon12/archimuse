@@ -3,26 +3,37 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ArchiMuse | Design Shop</title>
+    <meta name="description" content="ArchiMuse — architecture, interiors and furniture studies. Browse the studio catalog and start a client brief for a finished design." />
+    <meta name="theme-color" content="#141816" />
+    <meta property="og:title" content="ArchiMuse | Architecture & interiors" />
+    <meta property="og:description" content="Studio projects, interiors and furniture studies. Start a brief — we prepare the final." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="designs/soft-living.jpg" />
+    <title>ArchiMuse | Architecture & interiors</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body class="home-shell">
+    <a class="skip-link" href="#mainContent">Skip to content</a>
     <header class="topbar">
       <a class="brand" href="index.html">ArchiMuse</a>
-      <nav class="main-nav" data-nav>
+      <nav class="main-nav" data-nav aria-label="Primary">
         <a href="index.html" class="active" data-i18n="nav.home">Home</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
         <a href="projects.html" data-i18n="nav.projects">Projects</a>
         <a href="explore.html" data-i18n="nav.shop">Shop</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#projectBrief" data-i18n="nav.contact">Contact</a>
       </nav>
       <div class="topbar-right">
         <a href="cv.html" class="cv-icon" aria-label="CV" title="CV">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.1"/><path d="M5.2 19.2c1.5-3.2 3.9-5 6.8-5s5.3 1.8 6.8 5"/></svg>
         </a>
         <div class="mode-switch" aria-label="Theme">
-          <button type="button" class="mode-btn active" data-theme="cream" data-i18n="theme.cream">Cream</button>
+          <button type="button" class="mode-btn active" data-theme="cream" data-i18n="theme.cream">Studio</button>
           <button type="button" class="mode-btn" data-theme="dark" data-i18n="theme.dark">Dark</button>
         </div>
         <div class="lang-switch" aria-label="Language">
@@ -32,28 +43,26 @@
       </div>
     </header>
 
-    <main class="hero-page">
-      <section class="hero hero--shop hero--cinema">
+    <main class="hero-page" id="mainContent">
+      <section class="hero hero--shop hero--cinema" aria-label="ArchiMuse">
         <div class="hero-media" id="heroCinema" aria-hidden="true">
           <div class="hero-slides">
-            <img class="is-on" src="designs/soft-living.jpg" alt="" />
-            <img src="designs/atrium-house.jpg" alt="" />
-            <img src="designs/oak-kitchen.jpg" alt="" />
-            <img src="designs/courtyard-villa.jpg" alt="" />
-            <img src="designs/linen-interior.jpg" alt="" />
-            <img src="designs/stone-facade.jpg" alt="" />
+            <img class="is-on" src="designs/soft-living.jpg" alt="" width="1600" height="1000" fetchpriority="high" />
+            <img src="designs/atrium-house.jpg" alt="" width="1600" height="1000" loading="lazy" />
+            <img src="designs/oak-kitchen.jpg" alt="" width="1600" height="1000" loading="lazy" />
+            <img src="designs/courtyard-villa.jpg" alt="" width="1600" height="1000" loading="lazy" />
+            <img src="designs/linen-interior.jpg" alt="" width="1600" height="1000" loading="lazy" />
+            <img src="designs/stone-facade.jpg" alt="" width="1600" height="1000" loading="lazy" />
           </div>
-          <video id="heroVideo" muted loop playsinline preload="metadata" poster="designs/soft-living.jpg">
+          <video id="heroVideo" muted loop playsinline preload="none" poster="designs/soft-living.jpg">
             <source src="https://videos.pexels.com/video-files/7578554/7578554-hd_1280_720_30fps.mp4" type="video/mp4" />
-            <source src="https://cdn.coverr.co/videos/coverr-modern-glass-building-4638/1080p.mp4" type="video/mp4" />
           </video>
           <div class="hero-veil"></div>
         </div>
         <div class="hero-content reveal">
-          <p class="hero-eyebrow" data-i18n="home.eyebrow">Architecture & interiors</p>
           <h1>ArchiMuse</h1>
           <p data-i18n="home.lead">
-            Studio projects, furniture studies and interiors — open a card to see the work.
+            Architecture, interiors and furniture studies — calm spaces, honest materials, clear presentation.
           </p>
           <div class="hero-actions">
             <a class="btn" href="#projectBrief" data-i18n="brief.cta">Start a brief</a>
@@ -62,20 +71,76 @@
         </div>
       </section>
 
-      <section class="how-steps">
-        <h2 data-i18n="home.howTitle">How it works</h2>
+      <section class="studio-strip" aria-label="Studio focus">
+        <p class="studio-strip-line" data-i18n="home.strip">Prishtinë · Houses · Interiors · Furniture · Client briefs</p>
+      </section>
+
+      <section class="services-section" id="services">
+        <div class="section-intro reveal">
+          <p class="section-kicker" data-i18n="services.eyebrow">What we prepare</p>
+          <h2 data-i18n="services.title">Studio services</h2>
+          <p data-i18n="services.lead">From first reference to a finished proposal — designed for how you live and work.</p>
+        </div>
+        <div class="services-list">
+          <article class="service-row reveal">
+            <span class="service-index">01</span>
+            <div>
+              <h3 data-i18n="services.s1">House concepts</h3>
+              <p data-i18n="services.s1d">Plans, light wells, courtyards and calm façades oriented to site and daily life.</p>
+            </div>
+            <a class="service-link" href="projects.html" data-i18n="services.see">See work</a>
+          </article>
+          <article class="service-row reveal">
+            <span class="service-index">02</span>
+            <div>
+              <h3 data-i18n="services.s2">Interior atmospheres</h3>
+              <p data-i18n="services.s2d">Living rooms, kitchens and quiet bedrooms with measured material and light.</p>
+            </div>
+            <a class="service-link" href="projects.html" data-i18n="services.see">See work</a>
+          </article>
+          <article class="service-row reveal">
+            <span class="service-index">03</span>
+            <div>
+              <h3 data-i18n="services.s3">Furniture studies</h3>
+              <p data-i18n="services.s3d">Chairs and lounge pieces as proportion studies — form you can sit with.</p>
+            </div>
+            <a class="service-link" href="explore.html" data-i18n="services.see">See work</a>
+          </article>
+          <article class="service-row reveal">
+            <span class="service-index">04</span>
+            <div>
+              <h3 data-i18n="services.s4">Client briefs to final</h3>
+              <p data-i18n="services.s4d">You describe the space. We return a clear design direction and presentation.</p>
+            </div>
+            <a class="service-link" href="#projectBrief" data-i18n="brief.cta">Start a brief</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-header reveal">
+        <h2 data-i18n="home.featuredTitle">Selected projects</h2>
+        <p data-i18n="home.featuredSub">A short path into the studio — then the full set below.</p>
+      </section>
+      <section id="homeFeatured" class="featured-row"></section>
+
+      <section class="how-steps" id="process">
+        <div class="section-intro reveal">
+          <p class="section-kicker" data-i18n="home.processEyebrow">Process</p>
+          <h2 data-i18n="home.howTitle">How it works</h2>
+          <p data-i18n="home.howLead">Three calm steps from browsing to a prepared final.</p>
+        </div>
         <div class="how-grid">
-          <article class="how-card">
+          <article class="how-card reveal">
             <span>01</span>
             <h3 data-i18n="home.how1">Browse</h3>
             <p data-i18n="home.how1s">Open the projects and find a space you like.</p>
           </article>
-          <article class="how-card">
+          <article class="how-card reveal">
             <span>02</span>
             <h3 data-i18n="home.how2">Study</h3>
             <p data-i18n="home.how2s">See interiors, furniture and architecture studies.</p>
           </article>
-          <article class="how-card">
+          <article class="how-card reveal">
             <span>03</span>
             <h3 data-i18n="home.how3">Brief</h3>
             <p data-i18n="home.how3s">Tell us the basis. We prepare the final design.</p>
@@ -83,13 +148,54 @@
         </div>
       </section>
 
+      <section class="about-section" id="about">
+        <div class="about-media reveal">
+          <img src="designs/linen-interior.jpg" alt="Quiet linen interior study" width="900" height="1100" loading="lazy" />
+        </div>
+        <div class="about-copy reveal">
+          <p class="section-kicker" data-i18n="about.eyebrow">The studio</p>
+          <h2 data-i18n="about.title">Quiet work for lived-in spaces</h2>
+          <p data-i18n="about.lead">
+            ArchiMuse is a small Prishtinë studio led by Verda Mjekiqi. The work sits between building, room and object — how light enters, what a material does up close, and how a space feels when you walk in.
+          </p>
+          <p data-i18n="about.lead2">
+            Clients browse the catalog, mark a direction, then send a short brief. We answer with a clear final proposal — not noise.
+          </p>
+          <div class="about-actions">
+            <a class="btn" href="cv.html" data-i18n="about.cv">Meet the architect</a>
+            <a class="btn btn-outline" href="projects.html" data-i18n="home.ctaGallery">View projects</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-section" id="trust">
+        <div class="section-intro reveal">
+          <p class="section-kicker" data-i18n="trust.eyebrow">For clients</p>
+          <h2 data-i18n="trust.title">A calm way to begin</h2>
+        </div>
+        <div class="trust-grid">
+          <blockquote class="trust-quote reveal">
+            <p data-i18n="trust.q1">“Clear photos, clear steps — I knew what to ask for before we spoke.”</p>
+            <footer data-i18n="trust.a1">— Homeowner brief</footer>
+          </blockquote>
+          <blockquote class="trust-quote reveal">
+            <p data-i18n="trust.q2">“The brief form made it easy to describe materials and light without a long call.”</p>
+            <footer data-i18n="trust.a2">— Interior refresh</footer>
+          </blockquote>
+          <blockquote class="trust-quote reveal">
+            <p data-i18n="trust.q3">“Studio pieces felt considered — proportion first, decoration second.”</p>
+            <footer data-i18n="trust.a3">— Furniture study</footer>
+          </blockquote>
+        </div>
+      </section>
+
       <section class="brief-section" id="projectBrief">
-        <div class="brief-intro">
+        <div class="brief-intro reveal">
           <p class="brief-kicker" data-i18n="brief.eyebrow">Client brief</p>
           <h2 data-i18n="brief.title">What should we prepare?</h2>
           <p data-i18n="brief.lead">Four short steps. You write the basis — we send the final design.</p>
         </div>
-        <form id="briefForm" class="brief-form brief-wizard" novalidate>
+        <form id="briefForm" class="brief-form brief-wizard reveal" novalidate>
           <ol class="brief-progress" aria-label="Steps">
             <li class="is-on" data-goto="1"><span>01</span><em data-i18n="brief.step1">Interest</em></li>
             <li data-goto="2"><span>02</span><em data-i18n="brief.step2">Direction</em></li>
@@ -161,11 +267,11 @@
             <div class="brief-grid">
               <label>
                 <span data-i18n="brief.name">Name</span>
-                <input name="name" type="text" autocomplete="name" />
+                <input name="name" type="text" autocomplete="name" required />
               </label>
               <label>
                 <span data-i18n="brief.email">Email</span>
-                <input name="email" type="email" autocomplete="email" />
+                <input name="email" type="email" autocomplete="email" required />
               </label>
               <label>
                 <span data-i18n="brief.phone">Phone</span>
@@ -173,7 +279,7 @@
               </label>
               <label>
                 <span data-i18n="brief.city">City</span>
-                <input name="city" type="text" />
+                <input name="city" type="text" autocomplete="address-level2" />
               </label>
             </div>
           </div>
@@ -183,33 +289,38 @@
             <button class="btn" type="button" id="briefNext" data-i18n="brief.next">Continue</button>
             <button class="btn hidden" type="submit" id="briefSend" data-i18n="brief.send">Send brief — we prepare the final</button>
           </div>
-          <p id="briefMessage" class="brief-message" role="status"></p>
+          <p id="briefMessage" class="brief-message" role="status" aria-live="polite"></p>
         </form>
       </section>
 
-      <section class="section-header">
-        <h2 data-i18n="home.featuredTitle">Selected projects</h2>
-        <p data-i18n="home.featuredSub">A short path into the studio — then the full set below.</p>
-      </section>
-      <section id="homeFeatured" class="featured-row"></section>
-
-      <section class="section-header catalog-toolbar">
+      <section class="section-header catalog-toolbar reveal">
         <div>
           <h2 data-i18n="home.saleTitle">All projects</h2>
           <p data-i18n="home.saleSub">Filter by type or search a title.</p>
         </div>
-        <input id="homeSearch" class="home-search" type="search" data-i18n-placeholder="home.search" placeholder="Search designs…" />
+        <input id="homeSearch" class="home-search" type="search" data-i18n-placeholder="home.search" placeholder="Search designs…" autocomplete="off" />
       </section>
       <div id="categoryChips" class="chip-row"></div>
-      <p class="catalog-count"><span id="catalogCount">22</span> <span data-i18n="ui.results">designs</span></p>
+      <p class="catalog-count"><span id="catalogCount">0</span> <span data-i18n="ui.results">designs</span></p>
 
       <section id="homeDecorGrid" class="pins-grid shop-grid">
         <p class="empty-state" data-i18n="home.loading">Loading designs…</p>
       </section>
-      <section id="feedSkeleton" class="pins-grid shop-grid skeleton-grid hidden"></section>
+      <section id="feedSkeleton" class="pins-grid shop-grid skeleton-grid hidden" aria-hidden="true"></section>
+
+      <section class="cta-band reveal">
+        <div>
+          <h2 data-i18n="cta.title">Ready when you are</h2>
+          <p data-i18n="cta.lead">Send a brief, or browse the lookbook until a room feels right.</p>
+        </div>
+        <div class="cta-band-actions">
+          <a class="btn" href="#projectBrief" data-i18n="brief.cta">Start a brief</a>
+          <a class="btn btn-outline" href="projects.html" data-i18n="home.ctaGallery">View projects</a>
+        </div>
+      </section>
     </main>
 
-    <div id="pinDetailModal" class="modal hidden">
+    <div id="pinDetailModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="pinDetailTitle">
       <div class="modal-card detail-modal">
         <button id="closeDetailBtn" class="close-btn" type="button" aria-label="Close">×</button>
         <div id="pinDetailContent" class="detail-content"></div>
